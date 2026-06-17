@@ -15,6 +15,15 @@ Obsidian = 上下文、执行日志、复盘、沉淀、AI 记忆
 推荐 Agent：Codex。  
 兼容 Agent：Claude Code、ZCode、Work Buddy，以及支持文件读写、MCP、CLI 或 API 的常见 Agent。
 
+## Agent 工作形态
+
+推荐使用“项目 + 自动化协作”：
+
+- 在 Obsidian 里建立一个长期项目，保存规则、运行日志、决策、异常和沉淀。
+- 在 Agent 或自动化系统里建立每日/每周触发任务。
+- 自动化每次运行时先读取项目手册和 AI_Memory，再处理滴答清单和 Obsidian。
+- 人只处理待确认入口，不需要每天手动整理。
+
 ## 适合谁
 
 - 想用滴答清单管理任务，但不想把 Obsidian 变成任务调度中心。
